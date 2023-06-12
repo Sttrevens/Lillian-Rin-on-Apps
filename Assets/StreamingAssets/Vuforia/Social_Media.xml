@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <QCARConfig>
   <Tracking>
+    <ImageTarget name="target-1" size="1.000000 1.777778" />
+    <ImageTarget name="target-2" size="1.000000 1.777778" />
+    <ImageTarget name="target-3" size="1.000000 1.777778" />
     <ImageTarget name="social-media-test" size="1.000000 1.919167" />
   </Tracking>
 </QCARConfig>
